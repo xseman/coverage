@@ -38,7 +38,7 @@ multiple languages, and shows meaningful per-file diffs without external depende
 ## Usage
 
 ```yaml
-- uses: xseman/coverage@v0.3.0
+- uses: xseman/coverage@v0.4.1
   with:
       coverage-artifact-paths: bun:coverage/lcov.info
 ```
@@ -46,7 +46,7 @@ multiple languages, and shows meaningful per-file diffs without external depende
 With multiple tools and thresholds:
 
 ```yaml
-- uses: xseman/coverage@v0.3.0
+- uses: xseman/coverage@v0.4.1
   with:
       coverage-artifact-paths: |
           bun:coverage/lcov.info
@@ -70,7 +70,7 @@ jobs:
             - run: bun install
             - run: bun test --coverage --coverage-reporter=lcov
 
-            - uses: xseman/coverage@v0.3.0
+            - uses: xseman/coverage@v0.4.1
               with:
                   coverage-artifact-paths: bun:coverage/lcov.info
 ```
@@ -84,13 +84,13 @@ update the comment in place — producing one combined report.
 
 ```yaml
 # typescript-quality.yml
-- uses: xseman/coverage@v0.3.0
+- uses: xseman/coverage@v0.4.1
   with:
       update-comment-marker: "<!-- coverage-reporter-sticky -->"
       coverage-artifact-paths: bun:typescript/coverage/lcov.info
 
 # go-quality.yml
-- uses: xseman/coverage@v0.3.0
+- uses: xseman/coverage@v0.4.1
   with:
       update-comment-marker: "<!-- coverage-reporter-sticky -->"
       coverage-artifact-paths: go:go/coverage.out
