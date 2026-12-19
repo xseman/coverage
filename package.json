@@ -22,7 +22,7 @@
 		"build": "bun build src/index.ts --minify --production --target=node --outdir=lib --format=esm --entry-naming [dir]/[name].js",
 		"fmt": "dprint fmt",
 		"fmt:check": "dprint check",
-		"typecheck": "tsc --noEmit",
+		"typecheck": "bun check",
 		"test": "bun test --concurrent",
 		"test:watch": "bun test --watch --concurrent",
 		"test:coverage": "bun test --coverage --concurrent",
