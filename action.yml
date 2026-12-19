@@ -61,5 +61,5 @@ outputs:
         description: "ID of the created/updated PR comment."
 
 runs:
-    using: "node20"
+    using: "node24"
     main: "lib/index.js"

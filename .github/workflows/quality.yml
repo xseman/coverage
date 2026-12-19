@@ -2,7 +2,7 @@ name: Quality
 
 on:
     push:
-        branches: [main]
+        branches: [master]
         paths:
             - "src/**"
             - "package.json"
@@ -10,7 +10,7 @@ on:
             - "bunfig.toml"
             - ".github/workflows/quality.yml"
     pull_request:
-        branches: [main]
+        branches: [master]
         paths:
             - "src/**"
             - "package.json"
