@@ -32,9 +32,10 @@ import type {
 // Raw coverage strings populated by real tool invocations
 let F: GeneratedFixtures;
 
+// A cold `go test` compiles the fixture package first, past the 5 s default.
 beforeAll(async () => {
 	F = await generateFixtures();
-});
+}, 60_000);
 
 // ---------------------------------------------------------------------------
 // Bun LCOV integration (real `bun test --coverage` output)
